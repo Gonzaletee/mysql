@@ -64,6 +64,7 @@ Se analizan los meses con mayor promedio de ventas.
 Consulta SQL:
 
 ```sql
+SELECT
     MONTHNAME(SaleDate) AS Mes,
     avg(TotalAmount) AS ventas_total
 FROM 
